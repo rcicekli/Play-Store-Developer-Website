@@ -1,0 +1,253 @@
+.sidebar {
+
+    width:120px;
+    min-width:120px;
+
+    height:100vh;
+
+    background:#FFE600;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+
+    padding:24px 0;
+
+    box-sizing:border-box;
+
+
+    position:sticky;
+
+    top:0;
+
+
+    flex-shrink:0;
+
+
+    overflow:visible;
+
+
+    z-index:1000;
+
+}
+
+
+
+/* MENU BUTTON */
+
+.menuButton {
+
+    width:64px;
+
+    height:64px;
+
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+
+    border:none;
+
+    outline:none;
+
+
+    background:transparent;
+
+
+    border-radius:50%;
+
+
+    cursor:pointer;
+
+
+    transition:
+        background .25s,
+        transform .25s;
+
+}
+
+
+
+.menuButton:hover {
+
+    background:rgba(0,0,0,.08);
+
+    transform:rotate(90deg);
+
+}
+
+
+
+.menuButton:active {
+
+    transform:scale(.95);
+
+}
+
+
+
+/* LOGO */
+
+.logoContainer {
+
+    flex:1;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    overflow:visible;
+
+}
+
+
+
+.logoContainer span {
+
+    display:inline-block;
+
+
+    font-family:"bubble";
+
+
+    font-size:90px;
+
+    font-weight:900;
+
+
+    color:#111;
+
+
+    letter-spacing:10px;
+
+
+    white-space:nowrap;
+
+
+    transform:rotate(-90deg);
+
+}
+
+
+
+/* BOTTOM BUTTON */
+
+.bottomButton {
+
+    width:64px;
+    height:64px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#111;
+
+    cursor:pointer;
+
+
+    overflow:hidden;
+
+
+    transition:transform .25s ease;
+
+
+    img {
+
+        width:70%;
+
+        height:70%;
+
+        object-fit:contain;
+
+    }
+
+
+    &:hover {
+
+        transform:scale(1.08);
+
+    }
+
+}
+
+
+
+/* TABLET + MOBILE */
+
+@media(max-width:900px){
+
+
+    .sidebar {
+
+
+        width:100%;
+
+        min-width:100%;
+
+
+        height:90px;
+
+
+        flex-direction:row;
+
+
+        padding:0 20px;
+
+
+        position:sticky;
+
+        top:0;
+
+    }
+
+
+
+    .logoContainer {
+
+
+        flex:0;
+
+
+        justify-content:center;
+
+        align-items:center;
+
+    }
+
+
+
+    .logoContainer span {
+
+
+        font-size:22px;
+
+
+        transform:none;
+
+
+        white-space:nowrap;
+
+    }
+
+
+}

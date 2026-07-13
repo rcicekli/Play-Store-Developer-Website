@@ -1,0 +1,237 @@
+/* Card Container */
+
+.card {
+
+    position:relative;
+
+    width:100%;
+
+    height:100%;
+
+
+    display:block;
+
+
+    overflow:hidden;
+
+
+    border-radius:28px;
+
+
+    text-decoration:none;
+
+
+    background:#1f1f1f;
+
+
+    cursor:pointer;
+
+
+    transform-style:preserve-3d;
+
+    perspective:1800px;
+
+
+    z-index:1;
+
+
+    box-shadow:none;
+
+
+    transition:z-index 0s;
+
+}
+
+
+
+.card:hover {
+
+    z-index:99999;
+
+}
+
+
+
+/* Image */
+
+.card img {
+
+    width:100%;
+
+    height:100%;
+
+
+    object-fit:cover;
+
+
+    border-radius:28px;
+
+
+    display:block;
+
+
+    transition:
+
+        transform .6s cubic-bezier(.22,1,.36,1);
+
+}
+
+
+
+.card:hover img {
+
+    transform:scale(1.06);
+
+}
+
+
+
+.overlay {
+
+    position:absolute;
+
+    inset:0;
+
+    padding:20px;
+
+    background:transparent;
+
+    pointer-events:none;
+
+}
+
+
+.titleBox {
+
+    width:100%;
+
+    display:flex;
+
+    align-items:flex-start;
+
+    justify-content:space-between;
+
+}
+
+
+
+.title {
+
+    margin:0;
+
+    color:#111;
+
+    font-family:"bubble";
+
+    font-size:24px;
+
+    font-weight:900;
+
+    letter-spacing:2px;
+
+}
+
+
+
+.iconBox {
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:15px;
+
+
+    background:rgba(255,255,255,.35);
+
+    backdrop-filter:blur(10px);
+
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+
+    color:#111;
+
+    flex-shrink:0;
+
+}
+
+
+.card:hover .iconBox {
+
+
+    transform:scale(1.08);
+
+
+    background:rgba(255,255,255,.6);
+
+}
+
+
+
+/* Tablet */
+
+@media(max-width:1200px){
+
+
+    .title {
+
+        font-size:20px;
+
+    }
+
+
+}
+
+
+
+/* Mobile */
+
+@media(max-width:768px){
+
+
+    .overlay {
+
+        padding:16px;
+
+    }
+
+
+
+    .titleBox {
+
+        gap:12px;
+
+    }
+
+
+
+    .title {
+
+        font-size:17px;
+
+        letter-spacing:1.5px;
+
+    }
+
+
+
+    .iconBox {
+
+
+        width:42px;
+
+
+        height:42px;
+
+
+        border-radius:14px;
+
+    }
+
+
+}

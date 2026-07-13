@@ -1,0 +1,16 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f8e71c !important; 
+  font-family: 'Arial Black', sans-serif;
+}
+
+#root {
+  background-color: #f8e71c !important;
+  min-height: 100vh;
+}
+@font-face {
+    font-family: "bubble";
+    src: url("/src/assets/fonts/bubble.ttf") format("truetype");
+}
