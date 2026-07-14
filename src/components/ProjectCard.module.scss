@@ -1,29 +1,3 @@
-/* LARGE DESKTOP (2K+) */
-
-@media (min-width:2560px){
-
-.header {
-
-    flex-shrink:0;
-
-    margin-bottom:20px;
-
-
-    h3{
-        margin:0 0 8px;
-        color:#fff;
-        font-size:30px;
-    }
-
-
-    p{
-        margin:0;
-        color:rgba(255,255,255,.5);
-        font-size:20px;
-    }
-
-}
-
 
 
 
@@ -102,7 +76,7 @@
 }
 
 
-}
+
 
 
 
@@ -336,6 +310,47 @@
         cursor:grab;
 
     }
+
+
+}
+/* LARGE DESKTOP (2K+) */
+
+@media (min-width:2560px){
+
+.header {
+
+    flex-shrink:0;
+
+    margin-bottom:20px;
+
+
+    h3{
+        margin:0 0 8px;
+        color:#fff;
+        font-size:30px;
+    }
+
+
+    p{
+        margin:0;
+        color:rgba(255,255,255,.5);
+        font-size:20px;
+    }
+
+
+   
+}
+.slider{
+
+
+.projectItem{
+     flex:0 0 200px;
+            width:200px;
+            height:200px;
+}
+
+
+}
 
 
 }

@@ -304,10 +304,23 @@
     }
 
 
-    .playButton{
+       .playButton{
+
         position:absolute;
+
         bottom:20px;
-        left:20px;
+
+        left:50%;
+
+        transform:translateX(-50%);
+
+    }
+
+
+    .playButton:hover{
+
+        transform:translateX(-50%) translateY(-3px);
+
     }
 
   .titleRow h1 {
@@ -361,4 +374,183 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 10px;
   }
+}
+
+
+
+/* LARGE DESKTOP (2K+) */
+
+@media (min-width:2560px){
+
+
+    .page {
+
+        padding:60px;
+
+    }
+
+
+
+    /* HERO */
+
+    .hero {
+
+        height:700px;
+        border-radius:45px;
+
+    }
+
+
+    .overlay {
+
+        padding:80px;
+
+    }
+
+
+    .heroContent {
+
+        max-width:1000px;
+
+    }
+
+
+    .titleRow {
+
+        gap:30px;
+
+    }
+
+
+    .titleRow h1 {
+
+        font-size:90px;
+        line-height:1;
+
+    }
+
+
+    .titleIcon svg {
+
+        width:80px;
+        height:80px;
+
+    }
+
+
+
+    .heroContent p {
+
+        margin:35px 0 45px;
+
+        font-size:28px;
+
+        line-height:42px;
+
+    }
+
+
+
+    .playButton {
+
+        padding:20px 45px;
+
+        font-size:24px;
+
+        border-radius:22px;
+
+    }
+
+
+
+
+    /* CONTENT GRID */
+
+
+    .content {
+
+        margin-top:60px;
+
+        gap:40px;
+
+    }
+
+
+
+    /* CARDS */
+
+
+    .card {
+
+        padding:45px;
+
+        border-radius:40px;
+
+    }
+
+
+
+    .card h2 {
+
+        margin-bottom:35px;
+
+        font-size:45px;
+
+    }
+
+
+
+    .card p {
+
+
+        font-size:24px;
+
+        line-height:40px;
+
+    }
+
+
+
+    .fullWidth li {
+
+        margin-bottom:25px;
+
+        font-size:24px;
+
+        line-height:40px;
+
+    }
+
+
+
+    /* GALLERY */
+
+
+    .gallery {
+
+        gap:20px;
+
+    }
+
+
+    .gallery img {
+
+        border-radius:25px;
+
+        border-width:3px;
+
+    }
+
+
+
+    /* MODAL */
+
+
+    .modal {
+
+        padding:80px;
+
+    }
+
+
 }
